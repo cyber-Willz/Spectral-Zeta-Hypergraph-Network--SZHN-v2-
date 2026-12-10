@@ -1,0 +1,14 @@
+[package]
+name = "szhn"
+version = "0.3.0"
+edition = "2021"
+description = "SZHN: Spectral-Zeta Hypergraph Network - a zero-dependency neural network built from Hilbert-space, graph-Laplacian, Fiedler/Cheeger, spectral-hypergraph and Ihara/Riemann-zeta structure."
+license = "AGPL-3.0-or-later"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+
+[profile.test]
+opt-level = 3
